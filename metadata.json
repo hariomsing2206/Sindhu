@@ -1,0 +1,6 @@
+{
+  "name": "Sindhu: Dawn of the Bronze Prince",
+  "description": "Explore ancient Sindhu Village (2509 BC) in 3D as Prince Aravan with enterable houses, a bazaar, river boating, swimming, climbing ladders, interactive well physics, and a full day-night cycle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
